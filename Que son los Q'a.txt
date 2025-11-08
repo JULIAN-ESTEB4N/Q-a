@@ -1,1 +1,40 @@
 QA es el proceso o conjunto de actividades que se realizan para garantizar que un producto de software cumpla con los estándares de calidad, las especificaciones y los requisitos del cliente antes de ser entregado.
+
+
+Funciones QA
+Planificación de la Calidad
+
+Definir estándares de calidad que el proyecto debe cumplir.
+
+Establecer métricas e indicadores de desempeño.
+
+Elaborar planes de aseguramiento de calidad y estrategias de pruebas.
+
+Revisión y Validación de Requisitos
+
+Analizar que los requisitos del software sean claros, completos y alcanzables.
+
+Identificar inconsistencias o posibles problemas antes de que comience el desarrollo.
+ Supervisión del Proceso de Desarrollo
+
+Revisar que el equipo siga buenas prácticas de programación.
+
+Verificar que se respeten los procesos de control de versiones, documentación y normas de codificación.
+
+Control de Calidad de Productos Intermedios
+
+Revisar entregables parciales, como módulos o componentes del software.
+
+Detectar errores de manera temprana para evitar que lleguen al producto final.
+
+ Gestión de Pruebas
+
+Coordinar las pruebas de software (testing), tanto funcionales como no funcionales.
+
+Asegurar que los defectos detectados se registren, se corrijan y se verifiquen.
+
+Mejora Continua
+
+Analizar los procesos y resultados para identificar oportunidades de mejora.
+
+Implementar acciones correctivas y preventivas para aumentar la calidad en futuros proyectos.
