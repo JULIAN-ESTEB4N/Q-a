@@ -1,0 +1,1 @@
+QA es el proceso o conjunto de actividades que se realizan para garantizar que un producto de software cumpla con los estándares de calidad, las especificaciones y los requisitos del cliente antes de ser entregado.
